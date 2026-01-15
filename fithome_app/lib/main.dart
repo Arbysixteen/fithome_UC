@@ -12,17 +12,8 @@ import 'screens/splash_screen.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   try {
-    await Firebase.initializeApp(
-      options: const FirebaseOptions(
-        apiKey: 'AIzaSyDzba_2S9BboyrLjwMPcFhfmblHnETekuc',
-        appId: '1:633067084418:ios:6a89a3dd33d3c63017f29b',
-        messagingSenderId: '633067084418',
-        projectId: 'fithome-bfc26',
-        storageBucket: 'fithome-bfc26.firebasestorage.app',
-        iosBundleId: 'com.fithome.fit',
-        databaseURL: 'https://fithome-bfc26-default-rtdb.asia-southeast1.firebasedatabase.app',
-      ),
-    );
+    // Firebase will automatically use GoogleService-Info.plist on iOS
+    await Firebase.initializeApp();
     print('✅ Firebase initialized successfully');
   } catch (e) {
     print('❌ Firebase initialization error: $e');
